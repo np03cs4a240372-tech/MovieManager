@@ -1,0 +1,129 @@
+/* style.css - Minimal & Simple UI */
+
+/* General page styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    margin: 20px;
+    color: #222;
+    line-height: 1.5;
+}
+
+/* Headings */
+h1, h2, h3 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Form styles */
+form {
+    max-width: 400px;
+    margin: 0 auto 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input, form button {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    outline: none;
+}
+
+form input:focus {
+    border-color: #007BFF;
+}
+
+form button {
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+/* Search input */
+#search-input {
+    display: block;
+    margin: 10px auto 20px auto;
+    padding: 10px;
+    width: 90%;
+    max-width: 400px;
+    font-size: 14px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+}
+
+/* Movie list container */
+#movie-list {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Individual movie items */
+.movie-item {
+    background-color: #fff;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+}
+
+/* Movie inputs */
+.movie-item input {
+    padding: 6px;
+    font-size: 14px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    width: 120px;
+}
+
+/* Buttons inside movie item */
+.movie-item button {
+    padding: 6px 12px;
+    font-size: 13px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/* Save button */
+.save-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.save-btn:hover {
+    background-color: #1e7e34;
+}
+
+/* Delete button */
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #a71d2a;
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+    .movie-item input {
+        width: 100%;
+    }
+    form, #search-input {
+        width: 95%;
+    }
+}
